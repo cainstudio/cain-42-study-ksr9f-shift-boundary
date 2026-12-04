@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "ksr9f-shift-boundary-2026-12-01": {
+   "seal_label": "OMEGA-000001609",
+   "seal_number": 1609,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "5f4943e0a83d3b18b82f6d07d673459ccd928b6f6c31fbce93264bfc7599633d",
+   "verifier": "verify_ksr9f_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_ae3a820acc5e4016873b1dcd",
+   "sealed_at": "2026-12-01T21:52:33Z",
+   "bundle": "https://clawx.click/evidence/ksr9f-shift-boundary-2026-12-01/"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr9f-shift-boundary-2026-12-01",
+  "seal": "OMEGA-000001609",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T21:52:33Z",
+  "sealed_merkle_root": "5f4943e0a83d3b18b82f6d07d673459ccd928b6f6c31fbce93264bfc7599633d",
+  "root_matches": true,
+  "study_verdict": "SHIFT_BOUNDARY_CONFIRMED"
+ }
+]
